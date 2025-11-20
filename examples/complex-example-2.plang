@@ -1,0 +1,30 @@
+// Calculate 2D distance using pipes and tuples
+GetPoint() {
+    return (3, 4);
+}
+
+SquareComponents(point) {
+    var (x, y) = point;
+    return (x * x, y * y);
+}
+
+SumSquares(squared) {
+    var (x2, y2) = squared;
+    return x2 + y2;
+}
+
+Sqrt(n) {
+    // Simple approximation
+    var guess = n / 2;
+    var iterations = 10;
+    
+    for (var i = 0; i < iterations; i = i + 1) {
+        guess = (guess + n / guess) / 2;
+    }
+    
+    return guess;
+}
+
+// Calculate distance from origin: sqrt(x^2 + y^2)
+var distance = GetPoint() |> SquareComponents() |> SumSquares() |> Sqrt();
+Print("Distance from origin:", distance);

@@ -1,0 +1,11 @@
+// Recursive factorial function
+Factorial(n) {
+    if (n <= 1) {
+        return 1;
+    } else {
+        return n * Factorial(n - 1);
+    }
+}
+
+var result = Factorial(5);
+Print("5! =", result);

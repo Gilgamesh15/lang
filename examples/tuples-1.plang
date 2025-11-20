@@ -1,0 +1,21 @@
+// Generate Fibonacci sequence using tuple returns
+Fib(n) {
+    if (n <= 1) {
+        return (0, 1);
+    }
+    
+    var a = 0;
+    var b = 1;
+    
+    for (var i = 2; i <= n; i = i + 1) {
+        var temp = a + b;
+        a = b;
+        b = temp;
+    }
+    
+    return (a, b);
+}
+
+var (prev, current) = Fib(10);
+Print("Fibonacci(10):", current);
+Print("Fibonacci(9):", prev);

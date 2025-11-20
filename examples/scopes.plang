@@ -1,0 +1,18 @@
+// Demonstrate variable scoping
+var x = 100;
+
+Print("Outer x:", x);
+
+{
+    var x = 50;
+    Print("Inner block x:", x);
+    
+    {
+        var x = 25;
+        Print("Nested block x:", x);
+    }
+    
+    Print("Back to inner x:", x);
+}
+
+Print("Back to outer x:", x);

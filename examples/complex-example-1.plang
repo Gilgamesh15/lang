@@ -1,0 +1,41 @@
+// Check if a number is prime using multiple features
+IsPrime(n) {
+    if (n <= 1) {
+        return false;
+    }
+    
+    if (n == 2) {
+        return true;
+    }
+    
+    if (n > 2) {
+        var divisor = 2;
+        var limit = n / 2;
+        
+        while (divisor <= limit) {
+            var remainder = n - (n / divisor) * divisor;
+            
+            if (remainder == 0) {
+                return false;
+            }
+            
+            divisor = divisor + 1;
+        }
+    }
+    
+    return true;
+}
+
+PrintPrimes(max) {
+    Print("Primes up to", max);
+    
+    for (var num = 2; num <= max; num = num + 1) {
+        var isPrime = IsPrime(num);
+        
+        if (isPrime) {
+            Print(num);
+        }
+    }
+}
+
+PrintPrimes(30);

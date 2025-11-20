@@ -1,0 +1,9 @@
+// Countdown from 10 to 1
+var counter = 10;
+
+while (counter > 0) {
+    Print(counter);
+    counter = counter - 1;
+}
+
+Print("Blastoff!");

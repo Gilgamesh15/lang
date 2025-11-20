@@ -1,0 +1,17 @@
+// Demonstrate function piping
+Double(x) {
+    return x * 2;
+}
+
+AddTen(x) {
+    return x + 10;
+}
+
+Square(x) {
+    return x * x;
+}
+
+// 5 -> Double -> AddTen -> Square
+// (5 * 2 = 10) -> (10 + 10 = 20) -> (20 * 20 = 400)
+var result = 5 |> Double() |> AddTen() |> Square();
+Print("Result:", result);

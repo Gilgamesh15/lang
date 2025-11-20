@@ -1,0 +1,10 @@
+// Check if number is positive, negative, or zero
+var num = -5;
+
+if (num > 0) {
+    Print("Positive");
+} else if (num < 0) {
+    Print("Negative");
+} else {
+    Print("Zero");
+}

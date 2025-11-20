@@ -1,0 +1,11 @@
+// Function that returns multiple values
+Swap(a, b) {
+    return (b, a);
+}
+
+var x = 10;
+var y = 20;
+
+Print("Before:", x, y);
+var (x, y) = Swap(x, y);
+Print("After:", x, y);

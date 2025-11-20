@@ -1,0 +1,6 @@
+// Simple calculations
+var x = 10;
+var y = 20;
+var sum = x + y;
+var product = x * y;
+Print(sum, product);
